@@ -248,3 +248,5 @@ Cinematic brand-lit commercial photograph, shot on a 50mm full-frame lens at f/4
 ```
 
 # Generated 7 Dec 2026 18:31: scene-v1b-airport.png from the cinematic v1.txt, gemini-3-pro-image 2K 4:5, ~US$0.14. Day total ~US$1.39 (10 images).
+
+# Generated 7 Dec 2026 18:43: scene-v2b..v6b from the cinematic v2-v6 prompts, gemini-3-pro-image 2K 4:5, 5 images ~US$0.70. Day total ~US$2.09 (15 images).
